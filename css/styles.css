@@ -1,0 +1,168 @@
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto_Condensed-Regular') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/Roboto_Condensed-Italic.tff') format('truetype');
+    font-weight: bold, bolder;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Roboto';
+    src: url('../fonts/mi-fuente-italic.ttf') format('truetype');
+    font-weight: normal;
+    font-style: italic;
+}
+
+*{
+    font: 'Roboto';
+}
+
+h1 {
+    color: #FFFFFF;
+    background-color: #B77466;
+    width: 40%;
+    height: 50px;
+    margin: 20px auto;
+    border-radius: 25px;
+    text-align: center;
+    font-weight: bold;
+}
+
+h2 {
+    color: #FFFFFF;
+    background-color: #E2B59A;
+    width: 40%;
+    height: 40px;
+    margin: 15px auto;
+    border-radius: 20px;
+    text-align: center;
+}
+
+img {
+    border-radius: 25px;
+    border: 6px solid #FFE1AF;
+    display: block;
+    margin: 15px auto;
+}
+
+.ingredientes, .preparacion{
+    background-color: #86B0BD;
+    color: #ffffff;
+    text-align: left;
+    border-radius: 20px;
+    width: 20%;
+    height: auto;
+    margin: 10px auto;
+    padding: 10px;
+    padding-left: 30px;
+}
+
+.ingredientes{
+    font-weight: bold;
+}
+
+.Separator {
+    width: 70%;
+    height: 3px;
+    background-color: #FFFFFF;
+    border-radius: 3px;
+    margin: 25px auto;
+}
+
+.container{
+    max-width: 1035px;
+    margin: 50px auto;
+}
+
+.container .links{
+    display: block;
+    margin: 30px;
+    width: 40%;
+    float: left;
+}
+
+.links {
+    background-color: #957C62;
+    color: #FFE1AF;
+    text-align: center;
+    border-radius: 20px;
+    width: 15%;
+    height: auto;
+    margin: 30px auto;
+    padding: 15px;
+    padding-top: 0;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.links a {
+    color: #FFFFFF;
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+.links h2{
+    width: 100%;
+}
+
+.clearfix{
+    float: none;
+    clear: both;
+}
+
+.fondo_entradas {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/fondoentrada.png);
+    backdrop-filter: blur(5px);
+    background-position: center;
+    background-size: 400px;
+    border-radius: 40%;
+    background-attachment: fixed;
+}
+
+.fondo_sopas {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/fondosopas.png);
+    background-position: center;
+    background-size: 400px;
+    border-radius: 40%;
+    background-attachment: fixed;
+}
+
+.fondo_plato_fuerte {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/fondoplatofuerte.png);
+    background-position: center;
+    background-size: 400px;
+    border-radius: 40%;
+    background-attachment: fixed;
+}
+
+.fondo_guisados {
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/fondoguisados.png);
+    background-position: center;
+    background-size: 400px;
+    border-radius: 40%;
+    background-attachment: fixed;
+}
+
+#fondo_menu{
+    width: 100%;
+    height: 100vh;
+    background-image: url(../img/fondomenu.png);
+    background-position: center;
+    background-size: 400px;
+    border-radius: 40%;
+    background-attachment: fixed;
+}
